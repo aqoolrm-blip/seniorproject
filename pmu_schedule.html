@@ -1,0 +1,569 @@
+﻿<!DOCTYPE html>
+<html class="loading semi-dark-layout" lang="en" data-layout="semi-dark-layout" data-textdirection="ltr">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=0,minimal-ui">
+    <meta name="author" content="Abdul Aziz Abdul Saleem">
+    <link rel="apple-touch-icon" href="../../../app-assets/images/ico/apple-icon-120.png">
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600" rel="stylesheet">
+    <title>Course Offring - Prince Mohammad Bin Fahad University</title>
+     
+
+<!-- END GLOBAL MANDATORY STYLES -->
+    <!-- BEGIN: BASE PLUGINS  -->
+    <!-- END: PAGE STYLES -->
+    <!-- BEGIN THEME STYLES -->
+    <link rel="stylesheet" type="text/css" href="https://www.pmu.edu.sa/web-resources/home/css/h-menu.css" />
+    <link href="https://www.pmu.edu.sa/web-resources/home/css/Style-New.css" rel="stylesheet" type="text/css" />
+    <!-- END THEME STYLES -->
+    <link rel="stylesheet" type="text/css" href="/app-assets/vendors/css/vendors.min.css">
+     
+     <link href="/app-assets/css/plugins/forms/form-validation.css" rel="stylesheet" />
+    <link href="/app-assets/css/plugins/forms/form-validation.min.css" rel="stylesheet" />
+    <link href="/app-assets/vendors/css/forms/select/select2.min.css" rel="stylesheet" />
+    <link href="/app-assets/vendors/css/forms/select/select2-bootstrap-5-theme.min.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="/app-assets/vendors/css/tables/datatable/dataTables.bootstrap5.min.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/vendors/css/tables/datatable/responsive.bootstrap5.min.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/vendors/css/tables/datatable/buttons.bootstrap5.min.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/vendors/css/tables/datatable/rowGroup.bootstrap5.min.css">
+    <style>
+       
+         .was-validated select.select2:invalid + .select2.select2-container.select2-container--default span.select2-selection, select.select2.is-invalid + .select2.select2-container.select2-container--default span.select2-selection {
+                    border-color: #fa5c7c;
+                    padding-right: 2.25rem;
+                    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='%23fa5c7c' viewBox='-2 -2 7 7'%3e%3cpath stroke='%23fa5c7c' d='M0 0l3 3m0-3L0 3'/%3e%3ccircle r='.5'/%3e%3ccircle cx='3' r='.5'/%3e%3ccircle cy='3' r='.5'/%3e%3ccircle cx='3' cy='3' r='.5'/%3e%3c/svg%3E");
+                    background-repeat: no-repeat;
+                    background-position: right calc(0.375em + 0.1875rem) center;
+                    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+                }
+
+                .was-validated select.select2:invalid + .select2.select2-container.select2-container--default .select2-selection__arrow, select.select2.is-invalid + .select2.select2-container.select2-container--default .select2-selection__arrow {
+                    right: 25px !important;
+                }
+
+                .was-validated select.select2:valid + .select2.select2-container.select2-container--default span.select2-selection, select.select2.is-valid + .select2.select2-container.select2-container--default span.select2-selection {
+                    border-color: #0acf97;
+                    padding-right: 2.25rem;
+                    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%230acf97' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+                    background-repeat: no-repeat;
+                    background-position: right calc(0.375em + 0.1875rem) center;
+                    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+                }
+
+                .was-validated select.select2:valid + .select2.select2-container.select2-container--default .select2-selection__arrow, select.select2.is-valid + .select2.select2-container.select2-container--default .select2-selection__arrow {
+                    right: 25px !important;
+                }
+
+                .was-validated select.select2:invalid ~ .invalid-feedback,
+                .was-validated select.select2:invalid ~ .invalid-tooltip, select.select2.is-invalid ~ .invalid-feedback,
+                select.select2.is-invalid ~ .invalid-tooltip {
+                    display: block;
+                }
+        
+    </style>
+
+
+    
+    <!-- BEGIN: Theme CSS-->
+    <link rel="stylesheet" type="text/css" href="/app-assets/css/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/css/bootstrap-extended.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/css/colors.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/css/components.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/css/themes/dark-layout.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/css/themes/bordered-layout.css">
+    <link rel="stylesheet" type="text/css" href="/app-assets/css/themes/semi-dark-layout.css">
+
+
+    <!-- BEGIN: Custom CSS-->
+    <link rel="stylesheet" type="text/css" href="/assets/css/style.css">
+    <!-- END: Custom CSS-->
+<style>
+    /* Start by setting display:none to make this hidden.
+       Then we position it in relation to the viewport window
+       with position:fixed. Width, height, top and left speak
+       speak for themselves. Background we set to 80% white with
+       our animation centered, and no-repeating */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 100000;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background: rgba(0,0,0,0.8) url("../../app-assets/images/loaders/loader10.gif") 50% 50% no-repeat;
+        background-size: 32px 32px;
+    }
+    /*background:rgba(0,0,0,0.8);*/
+    /* When the body has the loading class, we turn
+       the scrollbar off with overflow:hidden */
+    body.loadingAjax {
+        overflow: hidden;
+    }
+
+        /* Anytime the body has the loading class, our
+       modal element will be visible */
+        body.loadingAjax .modal {
+            display: block;
+        }
+
+    .loading-area {
+        background-color: #FFF;
+        border-radius: 20px !important;
+        margin-left: 5%;
+        margin-right: 5%;
+        height: 30%;
+        width: 15%;
+    }
+
+    .loading-text {
+        color: #000;
+        font-size: 15px;
+    }
+
+    .center {
+        z-index: 1000;
+        margin: 300px auto;
+        padding: 10px;
+        width: 130px;
+        background-color: White;
+        border-radius: 10px;
+        filter: alpha(opacity=100);
+        opacity: 1;
+        -moz-opacity: 1;
+    }
+
+        .center img {
+            height: 128px;
+            width: 128px;
+        }
+
+        .center i {
+            height: 128px;
+            width: 128px;
+        }
+
+    .myloader {
+        position: fixed;
+        z-index: 100000000;
+        top: 40%;
+        left: 45%;
+        background-color: white;
+    }
+</style>  
+</head>
+<body class="vertical-layout vertical-menu-modern  navbar-floating footer-static  " data-open="click" data-menu="vertical-menu-modern" data-col="blank-page">
+    
+    <header id="header">
+        <div b-1xlrpz3vvk class="header-area container">
+            <div b-1xlrpz3vvk class="row">
+                <div b-1xlrpz3vvk class="col-xs-12">
+
+                </div>
+                <div b-1xlrpz3vvk class="col-xs-12 col-sm-12 hidden-xs">
+                    <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/#"><img b-1xlrpz3vvk src="https://pmu.edu.sa/web-resources/home/images/logo-name.png" /></a>
+                    <div b-1xlrpz3vvk class="social-list">
+                        <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/#"><img b-1xlrpz3vvk src="https://pmu.edu.sa/web-resources/home/images/logo-PMU-1.png" width="300" /></a>
+                    </div>
+                </div>
+                <div b-1xlrpz3vvk class="col-xs-12 col-sm-12 hidden-xs">
+                </div>
+            </div>
+        </div>
+    </header>
+   <div b-1xlrpz3vvk class="row">
+            <div b-1xlrpz3vvk class="col-xs-12">
+                <!-- logo mobile view -->
+                <div b-1xlrpz3vvk class="logo pull-left hidden visible-xs">
+                    <a b-1xlrpz3vvk class="mobile-float" href="https://www.pmu.edu.sa/"><img b-1xlrpz3vvk class="img-responsive" src="https://pmu.edu.sa/images/c-logo-new.png" alt="PMU" /></a>
+                    <div b-1xlrpz3vvk class="logo_add_mob"><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/#"><img b-1xlrpz3vvk src="https://pmu.edu.sa/web-resources/home/images/logo-name.png" style="padding:20px 0 0 0" /></a></div>
+                </div>
+                <!-- logo mobile view -->
+                <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/#" class="nav-opener pull-right hidden visible-xs"><i b-1xlrpz3vvk class="fa fa-bars"></i></a>
+                <nav b-1xlrpz3vvk id="nav" style="z-index:2000; ">
+                    <ul b-1xlrpz3vvk class="list-unstyled text-uppercase menu-left">
+                        <li b-1xlrpz3vvk>
+                            <!--<a href="../about/about.aspx">about <i class="fa fa-angle-down"></i></a> b-1xlrpz3vvk-->
+                            <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/about/about.aspx">about <i b-1xlrpz3vvk class="fa fa-angle-down"></i><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i></a>
+                            <span b-1xlrpz3vvk class="sf-menu-item-mobile-toggler"></span>
+                            <ul b-1xlrpz3vvk class="list-unstyled text-uppercase dropdown">
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/about/uni-vision-mission.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Vision &amp; Mission</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/about/Governance.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Governance</a></li>
+
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/about/deanships.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Deanships</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/about/puplications_presntations.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Publications &amp; Presentations</a></li>
+
+                            </ul>
+                        </li>
+                        <li b-1xlrpz3vvk>
+                            <!--<a href="../admission/admission-registration.aspx">admissions <i class="fa fa-angle-down"></i></a> b-1xlrpz3vvk-->
+                            <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/admission/admission-registration.aspx">Study at PMU <i b-1xlrpz3vvk class="fa fa-angle-down"></i><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i></a>
+                            <span b-1xlrpz3vvk class="sf-menu-item-mobile-toggler"></span>
+                            <ul b-1xlrpz3vvk class="list-unstyled text-uppercase dropdown">
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/admission/Admission.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Admission Office</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://admissions.pmu.edu.sa/"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Apply to PMU</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/admission/financial_aid_ro.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Financial Aid</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/admission/registration_office.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Registration</a></li>
+                            </ul>
+                        </li>
+                        <li b-1xlrpz3vvk>
+                            <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/academics/academics.aspx">academics <i b-1xlrpz3vvk class="fa fa-angle-down"></i><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i></a>
+                            <span b-1xlrpz3vvk class="sf-menu-item-mobile-toggler"></span>
+                            <ul b-1xlrpz3vvk class="list-unstyled text-uppercase dropdown">
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/academics/college_of_engineering_udp.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i>College of Engineering</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/academics/college_computer_engineering_science_udp.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i>College of Computer Engineering &amp; Sciences</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/academics/college_business_administration_udp.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i>College of Business Administration</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/academics/law_dept_cshs_udp.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i>College of LAW</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/Academics/College_of_Architecture_Design_UDP.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> College of Architecture and Design</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/academics/college_sciences_human_studies_udp.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i>College of Sciences &amp; Human Studies</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/academics/overview_pp.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Preparatory Program</a></li>
+
+
+                            </ul>
+                        </li>
+                        <li b-1xlrpz3vvk class="logo hidden-xs"><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/"><img b-1xlrpz3vvk class="img-responsive" src="https://www.pmu.edu.sa/images/c-logo-new.png" alt="PMU Logo" /></a></li>
+                        <li b-1xlrpz3vvk class="mar-zero">
+                            <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/research/">research <i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i></a>
+
+                        </li>
+                        <li b-1xlrpz3vvk>
+                            <a b-1xlrpz3vvk href="https://www.pmu.edu.sa/life_pmu/life_pmu.aspx">Students Life <i b-1xlrpz3vvk class="fa fa-angle-down"></i><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i></a>
+                            <span b-1xlrpz3vvk class="sf-menu-item-mobile-toggler"></span>
+                            <ul b-1xlrpz3vvk class="list-unstyled text-uppercase dropdown">
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/life_pmu/campus_life.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Campus Life</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/life_pmu/health_care_counseling_services.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Health Care &amp; Counseling Services</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/life_pmu/office_special_needs.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Office of Special Needs</a></li>
+                            </ul>
+                        </li>
+
+                        <li b-1xlrpz3vvk>
+
+                            <a b-1xlrpz3vvk href="javascript:void(0);">sign in <i b-1xlrpz3vvk class="fa fa-angle-down"></i><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i></a>
+                            <span b-1xlrpz3vvk class="sf-menu-item-mobile-toggler"></span>
+                            <ul b-1xlrpz3vvk class="list-unstyled text-uppercase dropdown signin">
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://blackboard.pmu.edu.sa/"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> BlackBoard</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/login/banner-login"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Banner Self<br b-1xlrpz3vvk />Service</a></li>
+
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://login.microsoftonline.com/"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Web Mail</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://www.pmu.edu.sa/resources_services/e_resources_lrc.aspx"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> E-Resources</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://iconnect.pmu.edu.sa/?login=Login+Portal"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Employee Self Services</a></li>
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://workflow.pmu.edu.sa/wfprod"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Banner Workflow</a></li>
+
+
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://aka.ms/sspr"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i> Self Service Password Reset</a></li>
+
+                                <li b-1xlrpz3vvk><a b-1xlrpz3vvk href="https://prodhelpdesk:8080/HomePage.do?view_type=my_view"><i b-1xlrpz3vvk class="fa fa-angle-right mobile-view"></i>On Campus IT HelpDesk</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+
+
+    <div b-1xlrpz3vvk class="app-content mt-1">
+        <hr b-1xlrpz3vvk class="bg-danger shadow-bottom shadow-lg" />    
+        <div b-1xlrpz3vvk class="content-wrapper">            
+            <div b-1xlrpz3vvk class="content-body">
+                <div b-1xlrpz3vvk class="row">
+                    <div b-1xlrpz3vvk class="col-12 p-2 mx-50 ">                        
+                        <div b-1xlrpz3vvk class="alert alert-primary" role="alert">
+                            <div b-1xlrpz3vvk class="alert-body">
+                                <div class="">
+    <form data-ajax="true" data-ajax-method="POST" data-ajax-begin="OnBegin" data-ajax-failure="OnFailure" data-ajax-success="OnSuccess" data-ajax-complete="OnComplete" data-ajax-update="#progress-search-result" action="/Home/getData" method="post">
+        
+        <div class="card">
+            <div class="card-header bg-dark">
+                <span class="text-primary text-left float-start font-20 "><strong>Course Offering</strong></span>
+            </div>
+            <div class="card-body mt-2">
+
+                <div class="row col-sm-12 form-inline mb-1">
+                    <div class="col-sm-4">
+                        <label class="form-label" for="TermList">Semester</label>
+                        <select class="select2 form-select ls-select2" id="TermList" name="TermList" data-val="true" data-val-required="The Gender field is required." required>
+                            <option value="">Select Semester</option>
+                                        <option value="202630">Summer Semester 2025/2026 (202630)</option>
+                                        <option value="202620">Spring Semester 2025/2026 (202620)</option>
+                                        <option value="202610">Fall Semester 2025/2026 (202610)</option>
+                                        <option value="202530">Summer Semester 2024/2025 (202530)</option>
+                                        <option value="202520">Spring Semester 2024/2025 (202520)</option>
+                                        <option value="202510">Fall Semester 2024/2025 (202510)</option>
+                                        <option value="202430">Summer Semester 2023/2024 (202430)</option>
+                                        <option value="202420">Spring Semester 2023/2024 (202420)</option>
+                                        <option value="202410">Fall Semester 2023/2024 (202410)</option>
+                                        <option value="202330">Summer Semester 2022/2023 (202330)</option>
+                                        <option value="202320">Spring Semester 2022/2023 (202320)</option>
+                                        <option value="202310">Fall Semester 2022/2023 (202310)</option>
+                                        <option value="202230">Summer Semester 2021/2022 (202230)</option>
+                                        <option value="202220">Spring Semester 2021/2022 (202220)</option>
+                                        <option value="202210">Fall Semester 2021/2022 (202210)</option>
+                                        <option value="202130">Summer Semester 2020/2021 (202130)</option>
+                                        <option value="202120">Spring Semester 2020/2021 (202120)</option>
+                                        <option value="202110">Fall Semester 2020/2021 (202110)</option>
+                                        <option value="202030">Summer Semester 2019/2020 (202030)</option>
+                                        <option value="202020">Spring Semester 2019/2020 (202020)</option>
+                                        <option value="202010">Fall Semester 2019/2020 (202010)</option>
+                                        <option value="201930">Summer Semester 2018/2019 (201930)</option>
+                                        <option value="201920">Spring Semester 2018/2019 (201920)</option>
+                                        <option value="201910">Fall Semester 2018/2019 (201910)</option>
+                                        <option value="201840">National IT Academy 2017/2018 (201840)</option>
+                                        <option value="201830">Summer Semester 2017/2018 (201830)</option>
+                                        <option value="201820">Spring Semester 2017/2018 (201820)</option>
+                                        <option value="201810">Fall Semester 2017/2018 (201810)</option>
+                                        <option value="201730">Summer Semester 2016/2017 (201730)</option>
+                                        <option value="201720">Spring Semester 2016/2017 (201720)</option>
+                                        <option value="201710">Fall Semester 2016/2017 (201710)</option>
+                                        <option value="201630">Summer Semester 2015/2016 (201630)</option>
+                                        <option value="201620">Spring Semester 2015/2016 (201620)</option>
+                                        <option value="201610">Fall Semester 2015/2016 (201610)</option>
+                                        <option value="201530">Summer Semester 2014/2015 (201530)</option>
+                                        <option value="201520">Spring Semester 2014/2015 (201520)</option>
+                                        <option value="201510">Fall Semester 2014/2015 (201510)</option>
+                                        <option value="201430">Summer Semester 2013/2014 (201430)</option>
+                                        <option value="201420">Spring Semester 2013/2014 (201420)</option>
+                                        <option value="201410">Fall Semester 2013/2014 (201410)</option>
+                                        <option value="201330">Summer Semester 2012/2013 (201330)</option>
+                                        <option value="201320">Spring Semester 2012/2013 (201320)</option>
+                                        <option value="201310">Fall Semester 2012/2013 (201310)</option>
+                                        <option value="201230">Summer Semester 2011/2012 (201230)</option>
+                                        <option value="201220">Spring Semester 2011/2012 (201220)</option>
+                                        <option value="201210">Fall Semester 2011/2012 (201210)</option>
+                                        <option value="201130">Summer Semester 2010/2011 (201130)</option>
+                                        <option value="201120">Spring Semester 2010/2011 (201120)</option>
+                                        <option value="201110">Fall Semester 2010/2011 (201110)</option>
+                                        <option value="201030">Summer Semester 2009/2010 (201030)</option>
+                                        <option value="201020">Spring Semester 2009/2010 (201020)</option>
+                                        <option value="201010">Fall Semester 2009/2010 (201010)</option>
+                                        <option value="200930">Summer Semester 2008/2009 (200930)</option>
+                                        <option value="200920">Spring Semester 2008/2009 (200920)</option>
+                                        <option value="200910">Fall Semester 2008/2009 (200910)</option>
+                                        <option value="200830">Summer Semester 2007/2008 (200830)</option>
+                                        <option value="200820">Spring Semester 2007/2008 (200820)</option>
+                                        <option value="200810">Fall Semester 2007/2008 (200810)</option>
+                                        <option value="200730">Summer Semester 200730 (200730)</option>
+                                        <option value="200720">Spring Semester 2006/2007 (200720)</option>
+                                        <option value="200710">Fall Semester 2006/2007 (200710)</option>
+                        </select>
+                          <span data-valmsg-for="TermList" 
+                              data-valmsg-replace="true"
+                              class="field-validation-valid"
+                              style="margin-left: 80px; color: red;" />
+                    </div>
+                    <div class="col-sm-4">
+                        <label class="form-label" for="CollegeList">College</label>
+                        <select class="select2 form-select custom-select ls-select2" id="CollegeList" name="CollegeList" data-val="true" data-val-required="The College field is required." required>
+                            <option value="">Select College</option>
+                            <option value="ALL">[All College]</option>
+                                <option value="AD">Advertising (AD)</option>
+                                <option value="AG">Architecture And Design (AG)</option>
+                                <option value="AR">Architecture (AR)</option>
+                                <option value="AS">Law (AS)</option>
+                                <option value="BA">Business Administration (BA)</option>
+                                <option value="CC">Core Curriculum (CC)</option>
+                                <option value="CE">Center of Res Dev &amp; Cont&#x27;g Ed (CE)</option>
+                                <option value="CO">Communication (CO)</option>
+                                <option value="CS">Computer Science (CS)</option>
+                                <option value="CT">Continuing Education (CT)</option>
+                                <option value="ED">Education (ED)</option>
+                                <option value="EG">English (EG)</option>
+                                <option value="EL">English and Literature (EL)</option>
+                                <option value="EN">Engineering (EN)</option>
+                                <option value="IT">Computer Engineering &amp; Science (IT)</option>
+                                <option value="LC">Learning Resources Center (LC)</option>
+                                <option value="LG">Linguistic (LG)</option>
+                                <option value="LT">Literature (LT)</option>
+                                <option value="MP">Management Sciences &amp; Planning (MP)</option>
+                                <option value="MT">Mathematics (MT)</option>
+                                <option value="PG">Petroleum Eng &amp; Geosciences (PG)</option>
+                                <option value="PO">Political Science (PO)</option>
+                                <option value="PR">Preparation Program (PR)</option>
+                                <option value="PS">Psychology (PS)</option>
+                                <option value="SE">Cont&#x27;g Educ &amp; Communi Services (SE)</option>
+                                <option value="SH">Sciences &amp; Human Studies (SH)</option>
+                        </select>                        
+                        <span data-valmsg-for="CollegeList" 
+                              data-valmsg-replace="true"
+                              class="field-validation-valid"
+                              style="margin-left: 80px; color: red;" />
+                    </div>
+                    <div class="col-sm-3">
+                        <label class="form-label" for="GenderList">Gender</label>
+                        <select class="select2 form-select custom-select ls-select2" id="GenderList" name="GenderList"  data-val="true" data-val-required="The Gender field is required." required>
+                            <option value="">Select Gender</option>
+                            <option value="ALL">[All Gender]</option>
+                            <option value="M1">Male</option>
+                            <option value="F1">Female</option>
+                        </select>
+                        <span data-valmsg-for="GenderList" 
+                              data-valmsg-replace="true"
+                              class="field-validation-valid"
+                              style="margin-left: 80px; color: red;" />
+                    </div>
+                    <div class="col-sm-1 float-end align-middle">
+                        <input type="submit" id="submitbtn" class="btn btn-primary waves-effect waves-light align-middle mt-2" value="Search" />
+                    </div>
+                </div>                
+                <hr />
+                <div class="row mb-0 mt-0 p-0" id="progress-search-result" name="progress-search-result">
+
+
+<section id="basic-datatable">
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <table class="datatables-basic table">
+                    <thead>
+                        <tr>                            
+                            <th>CRN</th>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>Section</th>
+                            <th>Course Date</th>
+                            <th>Course Timing</th>
+                            <th>Instructor</th>
+                            <th>Room</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody class="InfoTBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>                </div>
+            </div>
+        </div>
+
+       <input name="__RequestVerificationToken" type="hidden" value="CfDJ8O5RpXdSWwJKpQ-PIH_C9-GZ7Vl8jvN1k8Sf75DbSplTKXyKHjsmC5ewbcXHSZv-18rizr8Bl8SNK9EKQ0N-1ScOecx0YfoO6Sn6Mpj4DTlmC4F5rbkAc2KCitBB5B-lPWbToX9xlpGa9xF3wp-6sBU" /></form>
+    
+</div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            <!-- END: Content-->
+
+    <div b-1xlrpz3vvk class="sidenav-overlay"></div>
+    <div b-1xlrpz3vvk class="drag-target"></div>
+    
+     <!-- BEGIN: Footer-->
+<footer class="footer footer-static footer-light c-layout-footer c-layout-footer-7">
+    <div class="c-prefooter">
+        <div class="c-head">
+        <p class="clearfix mb-0"><span class="float-md-start d-block d-md-inline-block mt-25">COPYRIGHT &copy; 2023<a class="ms-25" href="https://pmu.edu.sa" target="_blank">Prince Mohammad Bin Fahd University</a>
+            <span class="d-none d-sm-inline-block">, All rights Reserved</span></span><span class="float-md-end d-none d-md-block">Created & Design by: Student Information System Department</span></p>
+    </div>
+    </div>
+        </footer>
+    <button class="btn btn-primary btn-icon scroll-top" type="button"><i data-feather="arrow-up"></i></button>
+    <!-- END: Footer-->
+
+      
+    <div class="modal"></div>    
+    <!-- BEGIN: Vendor JS-->
+    <script src="/app-assets/vendors/js/vendors.min.js"></script>
+    <!-- BEGIN Vendor JS-->
+
+
+
+<script src="/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    
+    <script src="/app-assets/vendors/js/tables/datatable/jquery.dataTables.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/dataTables.bootstrap5.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/dataTables.responsive.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/responsive.bootstrap5.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/datatables.checkboxes.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/datatables.buttons.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/jszip.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/pdfmake.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/vfs_fonts.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/buttons.html5.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/buttons.print.min.js"></script>
+    <script src="/app-assets/vendors/js/tables/datatable/dataTables.rowGroup.min.js"></script>
+
+    <script src="/app-assets/vendors/js/forms/select/select2.full.min.js"></script>
+    <script src="/lib/ajax-unobtrusive/jquery.unobtrusive-ajax.js"></script>
+    <script src="/js/searchtable.js"></script>
+
+    <script>
+        //$(document).ready(function () {
+        //    completed = function (xhr) {
+        //        alert(`Hi ${xhr.responseText}!`);
+        //    };
+        //});
+        OnComplete = function (xhr) {
+            //$("#progress-search-result").html(xhr.responseText);
+            var dt_basic_table = $('.datatables-basic');
+
+
+            if (dt_basic_table.length) {
+                var dt_basic = dt_basic_table.DataTable({
+                    order: [[2, 'desc']],
+                    displayLength: 10,
+                    responsive: true,
+                    lengthMenu: [10, 25, 50, 75, 100],
+                    language: {
+                        paginate: {
+                            // remove previous & next text from pagination
+                            previous: '&nbsp;',
+                            next: '&nbsp;'
+                        }
+                    }
+                });
+            }
+        };
+        function OnBegin() {
+            //$("#progress").show();
+        }
+
+        function OnFailure(response) {
+            alert("Error occured.");
+        }
+
+        function OnSuccess(response) {
+            //var message = "Name: " + response.Name;
+            //message += "\nCountry: " + response.Country;
+            $("#progress-search-result").html(response.responseText);
+            //alert(response);
+        }
+
+        //function OnComplete() {
+        //    $("#progress-search-result").html(xhr.responseText);
+        //}
+    </script>
+
+    <script src="/js/site.js?v=JM21aXkplE7CjwLCkRhnoowuJsjLttdqy7MpXdnnHLk"></script>
+    <script>
+        function displayBusyIndicator() {
+            console.log("In Fucnction");
+            $('.loading').show();
+        }
+        $(window).on('load', function() {
+            if (feather) {
+                feather.replace({
+                    width: 14,
+                    height: 14
+                });
+            }
+        });
+        $(window).on('beforeunload', function () {
+            displayBusyIndicator();
+        });
+        $body = $("body");       
+    </script>
+   
+</body>
+</html>
+
